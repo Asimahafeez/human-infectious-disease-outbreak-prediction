@@ -39,6 +39,7 @@ arduino
 Copy
 Edit
 streamlit run app.py
+link to access deployed version; https://human-infectious-disease-outbreak-prediction-1.streamlit.app/
 Deploying on Hugging Face Spaces
 Push all files (app.py, requirements.txt, and dataset CSV) to a GitHub repository.
 
@@ -56,5 +57,6 @@ Select a region from the dropdown.
 Select a genetic factor from the dropdown.
 
 Enter the number of cases.
+
 
 Click the Predict button to see the probability.
