@@ -1,0 +1,16 @@
+region,genetic_factor,cases,outbreak
+Asia,GeneA,120,1
+Asia,GeneB,45,0
+Asia,GeneC,70,0
+Europe,GeneA,200,1
+Europe,GeneB,80,0
+Europe,GeneC,30,0
+Africa,GeneA,150,1
+Africa,GeneB,95,1
+Africa,GeneC,60,0
+North America,GeneA,180,1
+North America,GeneB,55,0
+North America,GeneC,40,0
+South America,GeneA,140,1
+South America,GeneB,65,0
+South America,GeneC,50,0
